@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark palette -->
+    <color name="canvas">#0B1120</color>
+    <color name="surface">#131C31</color>
+    <color name="surface_alt">#1E293B</color>
+    <color name="border">#1E293B</color>
+    <color name="border_strong">#334155</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_tertiary">#64748B</color>
+
+    <color name="primary">#3B82F6</color>
+    <color name="primary_bright">#60A5FA</color>
+    <color name="primary_soft">#172554</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="price">#60A5FA</color>
+
+    <color name="accent">#10B981</color>
+    <color name="accent_dark">#34D399</color>
+    <color name="mint">#064E3B</color>
+    <color name="mint_text">#6EE7B7</color>
+
+    <color name="amber">#FBBF24</color>
+    <color name="amber_soft">#422006</color>
+    <color name="danger">#F87171</color>
+    <color name="on_danger">#450A0A</color>
+    <color name="danger_soft">#451A1A</color>
+
+    <color name="badge_bg">#172554</color>
+    <color name="badge_text">#93C5FD</color>
+    <color name="input_bg">#0F172A</color>
+    <color name="ripple">#333B82F6</color>
+    <color name="ripple_light">#223B82F6</color>
+</resources>

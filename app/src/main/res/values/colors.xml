@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light palette -->
+    <color name="canvas">#F4F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_alt">#F1F5F9</color>
+    <color name="border">#E2E8F0</color>
+    <color name="border_strong">#CBD5E1</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+
+    <color name="primary">#1D4ED8</color>
+    <color name="primary_bright">#2563EB</color>
+    <color name="primary_soft">#E8EFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="price">#1D4ED8</color>
+
+    <color name="accent">#10B981</color>
+    <color name="accent_dark">#059669</color>
+    <color name="mint">#D1FAE5</color>
+    <color name="mint_text">#047857</color>
+
+    <color name="amber">#F59E0B</color>
+    <color name="amber_soft">#FEF3C7</color>
+    <color name="danger">#DC2626</color>
+    <color name="on_danger">#FFFFFF</color>
+    <color name="danger_soft">#FEE2E2</color>
+
+    <color name="badge_bg">#EFF6FF</color>
+    <color name="badge_text">#1D4ED8</color>
+    <color name="input_bg">#F8FAFC</color>
+    <color name="ripple">#1F1D4ED8</color>
+    <color name="ripple_light">#141D4ED8</color>
+
+    <!-- Fixed brand colour (adaptive launcher background) -->
+    <color name="launcher_bg">#1D4ED8</color>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grace Manager</string>
+    <string name="logo_mark">G</string>
+    <string name="brand_subtitle">VEGETABLE PRICE BOARD</string>
+
+    <string name="add">Add</string>
+    <string name="search_hint">Search Malayalam or English</string>
+    <string name="clear_search">Clear search</string>
+    <string name="board_label">TODAY’S BOARD</string>
+    <string name="table_item">ITEM</string>
+    <string name="table_price">PRICE (₹)</string>
+    <string name="table_unit">UNIT</string>
+
+    <string name="footer_text">Offline · Prices saved on this device</string>
+
+    <string name="empty_title">Board is empty</string>
+    <string name="empty_message">Add your first item to start the price board.</string>
+    <string name="empty_search_title">No matches</string>
+    <string name="empty_search_message">No items match “%1$s”. Try another name.</string>
+    <string name="empty_add">Add an item</string>
+
+    <string name="cd_theme_light">Switch to light mode</string>
+    <string name="cd_theme_dark">Switch to dark mode</string>
+    <string name="cd_add_item">Add a new item</string>
+    <string name="cd_price_input">Price for %1$s</string>
+    <string name="cd_unit_badge">Unit %2$s for %1$s. Tap to change.</string>
+    <string name="cd_edit_item">Edit %1$s</string>
+
+    <string name="dialog_add_title">Add a new item</string>
+    <string name="dialog_edit_title">Edit item</string>
+    <string name="dialog_add_subtitle">Both names appear on the price board.</string>
+    <string name="dialog_edit_subtitle">Update the names, price or unit.</string>
+    <string name="label_malayalam">Malayalam name</string>
+    <string name="label_english">English name</string>
+    <string name="label_price">Price (₹)</string>
+    <string name="label_unit">UNIT</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete item?</string>
+    <string name="delete_message">%1$s will be removed from the price board.</string>
+
+    <string name="error_malayalam">Enter the Malayalam name</string>
+    <string name="error_english">Enter the English name</string>
+    <string name="error_price">Enter a valid price</string>
+
+    <string name="count_filtered">%1$d of %2$d items</string>
+    <plurals name="items_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <string name="unit_kg">kg</string>
+    <string name="unit_g">g</string>
+    <string name="unit_pc">pc</string>
+    <string name="unit_ltr">ltr</string>
+    <string name="unit_ml">ml</string>
+</resources>
